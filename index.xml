@@ -12,9 +12,16 @@
 			<copyright>[© CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)</copyright>
 		
 		
-			<lastBuildDate>Fri, 13 Nov 2026 02:09:20 +0900</lastBuildDate>
+			<lastBuildDate>Sun, 29 Nov 2026 22:30:09 +0900</lastBuildDate>
 		
 			<atom:link href="https://minyeamer.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Airflow Time Schedule - 여러 Dag의 실행 패턴을 한눈에 보기</title>
+				<link>https://minyeamer.github.io/blog/pr-71558-time-schedule/</link>
+				<pubDate>Sun, 29 Nov 2026 22:30:09 +0900</pubDate>
+				<guid>https://minyeamer.github.io/blog/pr-71558-time-schedule/</guid>
+				<description>&lt;blockquote class=&#34;sc-hint info&#34;&gt;&#xA;&lt;p&gt;&lt;i class=&#34;icon-magic&#34;&gt;&lt;/i&gt; &lt;strong&gt;AI 요약 &amp;amp; 가이드&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;여러 Dag의 스케줄을 최대한 겹치지 않게 배치하고 싶다는 필요에서 출발해,&#xA;Apache Airflow에 &lt;strong&gt;Time Schedule&lt;/strong&gt; UI를 추가한 PR &lt;a href=&#34;https://github.com/apache/airflow/pull/71558&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;#71558&lt;/a&gt; 기여 기록입니다.&#xA;대시보드에서 화면을 여는 순간부터 서버가 Dag 실행 이력을 필터링 및 집계하고,&#xA;브라우저가 Day/Week 일정 막대로 표시하기까지의 흐름을 실제 코드와 함께 설명합니다.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;#%eb%b0%b0%ea%b2%bd%ea%b3%bc-%eb%aa%a9%ec%a0%81&#34;&gt;배경과 목적&lt;/a&gt;&lt;/strong&gt;: 여러 Dag을 운영하면서 실행이 덜 겹치는 시간대를 찾고 싶었던 이유를 설명합니다.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;#%ec%a0%84%ec%b2%b4-%ed%9d%90%eb%a6%84%eb%8f%84&#34;&gt;전체 흐름도&lt;/a&gt;&lt;/strong&gt;: 화면 진입부터 Dag run 조회와 집계까지의 흐름을 그래프로 정리했습니다.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;#%ed%94%84%eb%a1%a0%ed%8a%b8%ec%97%94%eb%93%9c-%ea%b5%ac%ed%98%84&#34;&gt;프론트엔드 구현&lt;/a&gt;&lt;/strong&gt; / &lt;strong&gt;&lt;a href=&#34;#%eb%b0%b1%ec%97%94%eb%93%9c-%ea%b5%ac%ed%98%84&#34;&gt;백엔드 구현&lt;/a&gt;&lt;/strong&gt;: 일정 막대가 만들어지고 표시되는 코드를 살펴봅니다.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;#%ed%99%94%eb%a9%b4-%ec%a1%b0%ec%9e%91%ea%b3%bc-api-%ec%97%b0%eb%8f%99&#34;&gt;화면 조작과 API 연동&lt;/a&gt;&lt;/strong&gt;: 확대/축소와 일정 막대 클릭이 API 요청으로 이어지는 과정을 설명합니다.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;&lt;a href=&#34;#%ec%b4%88%ea%b8%b0-%ec%84%a4%ea%b3%84%ec%99%80-%eb%a6%ac%eb%b7%b0-%eb%b0%98%ec%98%81&#34;&gt;초기 설계와 리뷰 반영&lt;/a&gt;&lt;/strong&gt;: Slack 논의에 따라 구현을 바꾼 과정과 문서 업데이트를 돌아봅니다.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;배경과-목적&#34;&gt;배경과 목적&#xA;  &lt;a class=&#34;anchor&#34; href=&#34;#%eb%b0%b0%ea%b2%bd%ea%b3%bc-%eb%aa%a9%ec%a0%81&#34;&gt;#&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;저는 Airflow에 새로운 Dag을 만들 때마다 기존 Dag과 실행 시간이 최대한 겹치지 않게 하려고&#xA;다른 Dag에 지정된 스케줄을 확인합니다.&#xA;대부분이 하루 한 번 호출되는 배치 작업이고 엔터프라이즈 수준에서 봤을 때 Dag의 개수도 많은 편은 아니지만,&#xA;같은 시간에 동시에 돌아가는 작업의 수를 최소화하고자 스케줄을 관리하고 있습니다.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>NVIDIA AI Day Seoul 2026 참가 후기</title>
 				<link>https://minyeamer.github.io/blog/nvidia-ai-day-seoul-2026/</link>

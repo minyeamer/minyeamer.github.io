@@ -2,13 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://minyeamer.github.io/</loc>
-    <lastmod>2026-11-13T02:09:20+09:00</lastmod>
+    <loc>https://minyeamer.github.io/blog/pr-71558-time-schedule/</loc>
+    <lastmod>2026-11-29T22:30:09+09:00</lastmod>
   </url><url>
-    <loc>https://minyeamer.github.io/blog/nvidia-ai-day-seoul-2026/</loc>
-    <lastmod>2026-11-13T02:09:20+09:00</lastmod>
+    <loc>https://minyeamer.github.io/</loc>
+    <lastmod>2026-11-29T22:30:09+09:00</lastmod>
   </url><url>
     <loc>https://minyeamer.github.io/posts/</loc>
+    <lastmod>2026-11-29T22:30:09+09:00</lastmod>
+  </url><url>
+    <loc>https://minyeamer.github.io/blog/nvidia-ai-day-seoul-2026/</loc>
     <lastmod>2026-11-13T02:09:20+09:00</lastmod>
   </url><url>
     <loc>https://minyeamer.github.io/blog/linkmerce-atlas/</loc>
