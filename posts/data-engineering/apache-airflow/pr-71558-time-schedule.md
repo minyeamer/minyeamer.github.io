@@ -8,7 +8,7 @@ description: >
   일정 막대에서 Dag run을 찾는 방법과 PR 리뷰, Slack 논의, 사용자 문서 갱신 과정을 정리합니다.
 cover: "https://dl.dropboxusercontent.com/scl/fi/8oxi6rw0kesl9l3egs78s/airflow-00-cover.webp?rlkey=6abx67jiweasmlwehj4o4gdle&raw=1"
 categories: ["Data Engineering", "Apache Airflow"]
-tags: ["Apache Airflow", "Time Schedule", "Airflow UI", "Dag 스케줄", "React", "TypeScript", "FastAPI", "SQLAlchemy", "NDJSON", "Sphinx", "Slack", "코드 리뷰", "오픈소스 기여", "Codex", "GitHub Copilot"]
+tags: ["Apache Airflow", "Time Schedule", "Airflow UI", "Dag 스케줄", "React", "TypeScript", "FastAPI", "NDJSON", "Slack", "코드 리뷰", "오픈소스 기여"]
 ---
 
 {{% hint info %}}
@@ -45,11 +45,12 @@ Time Schedule을 만들고, Apache Airflow에 PR을 올렸습니다.
 ### airflow-dag-gantt 플러그인
 
 Time Schedule의 화면을 구상할 때 가장 큰 영향을 받은 것이 `airflow-dag-gantt` 플러그인입니다.
+
 Time Schedule UI의 필요성을 느끼기 전부터 이 플러그인을 알고 있었는데,
-Airflow의 커미터 [추영욱](https://github.com/choo121600)님이
-Airflow 한국사용자모임 포럼에 올린 글
-"[여러 Dag 실행 시간을 한눈에 보고 싶어서 플러그인으로 만들어봤습니다](https://discourse.airflow-kr.org/t/dag/558)"을
-통해 처음 접했습니다.
+Airflow의 커미터 [추영욱](https://github.com/choo121600)님께서
+Airflow 한국사용자모임 포럼에 올리신
+[여러 Dag 실행 시간을 한눈에 보고 싶어서 플러그인으로 만들어봤습니다](https://discourse.airflow-kr.org/t/dag/558)
+글을 통해 처음 접했습니다.
 당시 이 글을 보고 이러한 기능이 Airflow에 정식으로 들어가게 되면 좋겠다고 생각했습니다.
 
 ![airflow-dag-gantt](https://dl.dropboxusercontent.com/scl/fi/iefhigktrsmznz6c3wike/pr-71558-01-gantt-chart.webp?rlkey=ww3c3zl548zzqwygt7bvjawfu&raw=1)
