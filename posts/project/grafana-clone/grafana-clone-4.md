@@ -5,9 +5,9 @@ layout: "post"
 description: >
   Grafana의 대시보드 편집과 저장 구조를 분석하고 React 패널 편집기와 Go PUT API를 구현합니다.
   SQL 미리보기, 패널 추가와 삭제, 순서 변경, 편집 취소, PostgreSQL JSONB 저장을 연결하고 입력 검증과 React 상호작용을 테스트합니다.
-categories: ["Project", "Grafana Clone"]
 cover: "https://dl.dropboxusercontent.com/scl/fi/iauuwbyhrjvbpf2auhqdc/grafana-clone-08-edit-panel.webp?rlkey=mqm5mmj5nwnwqmf1ph04coxox&raw=1"
 thumbnail: "https://dl.dropboxusercontent.com/scl/fi/aemlct9pg86wza6kwd7da/grafana-00-logo.webp?rlkey=ud43ycrmipiugi9hjwfh1zmgp&raw=1"
+categories: ["Project", "Grafana Clone"]
 tags: ["Grafana", "Grafana 클론코딩", "대시보드 편집", "패널 편집", "React", "Go", "TypeScript", "PostgreSQL", "JSONB", "REST API", "SQL", "Vitest", "React Testing Library"]
 series: ["Grafana 클론코딩"]
 ---
