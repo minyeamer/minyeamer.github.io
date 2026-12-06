@@ -78,7 +78,7 @@ const pages = [
     "/list/oldest/",
     "/list/newest/",
     "/tags/",
-    "/main.min.3db1f4d1ded80191f2cb429b9ec16d97fd667c1cd1040507e49514dd026c5303.css",
+    "/main.min.ba834100c34d8aac5223f4b66f42f2efe492d5b139eb7e46f52ebc395748a36b.css",
   
 ];
 
