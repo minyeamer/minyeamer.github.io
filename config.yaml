@@ -82,6 +82,9 @@ params:
   GoogleAnalytics:
     tagId: "G-BJ8Z9RMBPJ"
 
+  siteStats:
+    endpoint: "https://minystory-ga4-api.hit-count.workers.dev/stats"
+
   searchEngine:
     google:
       siteVerificationTag: "u1tWcHmHUZWfFT1cHaku6sqU-bK40N3WLR-C-4VUWN0"
