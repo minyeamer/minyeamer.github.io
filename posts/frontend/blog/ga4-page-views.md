@@ -68,13 +68,13 @@ Hugo 블로그에서 보여줄 지표를 표로 정리하면 다음과 같습니
 
 | 표시 위치 | 응답 필드 | GA4 지표 | 조회 기간 |
 | --- | --- | --- | --- |
-| 사이드 메뉴 > 전체 방문수 | `total` | `sessions` | 수집 시작일부터 어제까지 |
+| 사이드 메뉴 > 전체 방문수 | `total` | `sessions` | 수집 시작일부터 오늘까지 |
 | 사이드 메뉴 > 오늘 방문수 | `today` | `sessions` | 오늘 |
 | 사이드 메뉴 > 어제 방문수 | `yesterday` | `sessions` | 어제 |
-| 글 제목 아래 > 조회수 | `pageViews[경로]` | `screenPageViews` | 수집 시작일부터 어제까지, `pagePath`로 구분 |
+| 글 제목 아래 > 조회수 | `pageViews[경로]` | `screenPageViews` | 수집 시작일부터 오늘까지, `pagePath`로 구분 |
 
 날짜는 GA4 속성의 보고 시간대인 `Asia/Seoul`을 기준으로 계산했습니다.
-전체 방문수에는 오늘 집계된 수치가 포함되지 않고, 글 조회수에도 같은 누적 범위를 적용했습니다.
+전체 방문수와 글별 조회수에는 오늘 집계된 수치까지 포함됩니다.
 GA4에서 제공하는 데이터 보고 기대치 문서의
 [데이터 최신 상태](https://developers.google.com/analytics/devguides/reporting/data/v1/reporting-data-expectations?hl=ko#data_freshness)
 문단에 따르면, 오늘 방문수는 GA4 자체의 처리 지연이 있어, 방문 직후에도 화면의 숫자가 그대로일 수 있습니다.
@@ -432,10 +432,10 @@ async function refreshSnapshot(env) {
     yesterdayVisits,
     pageViews,
   ] = await Promise.all([
-    getSessionCount(env, token, env.GA4_START_DATE, yesterday),
+    getSessionCount(env, token, env.GA4_START_DATE, today),
     getSessionCount(env, token, today, today),
     getSessionCount(env, token, yesterday, yesterday),
-    getPageViews(env, token, env.GA4_START_DATE, yesterday),
+    getPageViews(env, token, env.GA4_START_DATE, today),
   ]);
 
   const snapshot = {
